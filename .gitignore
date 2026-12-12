@@ -1,0 +1,18 @@
+# Reference media and generated renders are intentionally not part of this source repo.
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.mp3
+*.aac
+*.png
+*.jpg
+*.jpeg
+output/
+study/
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+venv/
+*.log
